@@ -2,11 +2,12 @@
 
 import datetime
 
-import musicbrainzngs
-import requests
 from beets import config, ui
 from beets.plugins import BeetsPlugin
 from beetsplug.lastimport import process_tracks
+
+import musicbrainzngs
+import requests
 
 
 class ListenBrainzPlugin(BeetsPlugin):
