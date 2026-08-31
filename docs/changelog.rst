@@ -1,7 +1,7 @@
 Changelog
 =========
 
-Changelog goes here! Please add your entry to the bottom of one of the lists
+Changelog goes here! Please add your entry to the bottom of one of the lists.
 below!
 
 Unreleased
