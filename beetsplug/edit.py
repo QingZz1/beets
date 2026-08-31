@@ -20,6 +20,12 @@ import os
 import shlex
 import subprocess
 from tempfile import NamedTemporaryFile
+from typing import List, Optional, Tuple
+
+import beets.ui.commands as ui_commands
+from beets import config, library, util
+from beets.dbcore import Item, QueryParser
+from beetsplug import edit
 
 import yaml
 
