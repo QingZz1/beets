@@ -1,6 +1,8 @@
 """Adds Listenbrainz support to Beets."""
 
 import datetime
+import re
+
 
 import musicbrainzngs
 import requests
